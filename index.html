@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Origami-Werkstatt – Falten mit einem A4-Blatt</title>
+  <meta name="description" content="Origami für Kinder: einfache Figuren aus einem DIN-A4-Blatt mit Schritt-für-Schritt-Anleitung.">
+  <meta name="theme-color" content="#7c3aed">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><polygon points='50,8 92,50 50,92 8,50' fill='%23facc15' stroke='%23333' stroke-width='4'/><polygon points='50,8 92,50 50,50' fill='%23f59e0b'/></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <button class="back hidden" id="back" aria-label="Zurück zur Übersicht">←</button>
+    <div class="brand" id="home">
+      <span class="logo" aria-hidden="true">
+        <svg viewBox="0 0 100 100"><polygon points="50,8 92,50 50,92 8,50" fill="#facc15" stroke="#333" stroke-width="4" stroke-linejoin="round"/><polygon points="50,8 92,50 50,50" fill="#f59e0b" stroke="#333" stroke-width="4" stroke-linejoin="round"/></svg>
+      </span>
+      <div>
+        <h1>Origami-Werkstatt</h1>
+        <p class="sub">Alles aus einem einzigen A4-Blatt</p>
+      </div>
+    </div>
+  </header>
+
+  <main id="app"></main>
+
+  <template id="tpl-home">
+    <section class="intro">
+      <p>Such dir eine Figur aus und falte Schritt für Schritt mit. Du brauchst nur <strong>ein DIN-A4-Blatt</strong> – manchmal noch eine Schere.</p>
+      <div class="filters" role="group" aria-label="Schwierigkeit">
+        <button class="chip active" data-level="0">Alle</button>
+        <button class="chip" data-level="1">★ Leicht</button>
+        <button class="chip" data-level="2">★★ Mittel</button>
+        <button class="chip" data-level="3">★★★ Knifflig</button>
+      </div>
+    </section>
+    <section class="grid" id="grid"></section>
+    <details class="help">
+      <summary>So liest du die Bilder</summary>
+      <div class="legend">
+        <div><svg viewBox="0 0 60 20"><line class="valley" x1="2" y1="10" x2="58" y2="10"/></svg> <b>Talfalte:</b> nach vorne zu dir falten</div>
+        <div><svg viewBox="0 0 60 20"><line class="mountain" x1="2" y1="10" x2="58" y2="10"/></svg> <b>Bergfalte:</b> nach hinten falten</div>
+        <div><svg viewBox="0 0 60 20"><path class="arrow" d="M4 14 Q30 0 50 12"/><polygon class="ahead" points="56,15 45,14 50,6"/></svg> <b>Pfeil:</b> hier hin falten</div>
+        <div><svg viewBox="0 0 60 20"><line class="crease" x1="2" y1="10" x2="58" y2="10"/></svg> <b>Dünne Linie:</b> Knick, der schon da ist</div>
+        <div><svg viewBox="-20 -20 40 40" width="28"><circle r="15" class="flip-bg"/><path class="arrow" d="M-8 -3 A9 9 0 1 1 -3 7"/></svg> <b>Umdrehen:</b> das Papier wenden</div>
+      </div>
+      <p class="parents"><b>Für Eltern:</b> Bei Figuren mit dem Hinweis „Quadrat“ wird zuerst aus dem A4-Blatt ein Quadrat gemacht – dafür braucht man einmal eine Schere (oder man reißt den Streifen an einer scharfen Falz ab). Mit dem 🔊-Knopf wird jeder Schritt vorgelesen.</p>
+    </details>
+  </template>
+
+  <template id="tpl-detail">
+    <section class="detail">
+      <div class="detail-head">
+        <h2 class="fig-name"></h2>
+        <div class="meta"></div>
+      </div>
+      <div class="stage">
+        <div class="diagram" aria-live="polite"></div>
+        <div class="step-info">
+          <div class="step-count"></div>
+          <p class="step-text"></p>
+          <button class="speak" aria-label="Vorlesen">🔊 Vorlesen</button>
+        </div>
+      </div>
+      <div class="dots" role="tablist" aria-label="Schritte"></div>
+      <nav class="stepnav">
+        <button class="btn prev">← Zurück</button>
+        <button class="btn next primary">Weiter →</button>
+      </nav>
+    </section>
+  </template>
+
+  <div class="confetti" id="confetti" aria-hidden="true"></div>
+
+  <script src="js/draw.js"></script>
+  <script src="js/figures.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
