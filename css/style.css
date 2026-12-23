@@ -148,6 +148,7 @@ svg { --c1: #fde68a; --c2: #f59e0b; overflow: visible; }
 .motion { fill: none; stroke: #94a3b8; stroke-width: 3; stroke-linecap: round; }
 .water { fill: none; stroke: #38bdf8; stroke-width: 4; stroke-linecap: round; }
 .glue { fill: #fde047; opacity: .85; }
+.heart { fill: #ef4444; stroke: #2b2730; stroke-width: 1; }
 .star { fill: #fde047; stroke: #2b2730; stroke-width: 1.2; stroke-linejoin: round; }
 
 /* Konfetti */

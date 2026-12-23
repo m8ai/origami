@@ -12,11 +12,20 @@ Jede Figur wird aus **einem einzigen DIN-A4-Blatt** gefaltet.
 | Hundegesicht | ★ | A4 → Quadrat |
 | Papierflieger | ★ | direkt A4 |
 | Fächer | ★ | direkt A4 |
+| Marienkäfer | ★ | A4 → Quadrat |
+| Pinguin | ★ | A4 → Quadrat |
+| Briefumschlag | ★ | direkt A4 |
 | Papierhut | ★★ | direkt A4 |
 | Trinkbecher | ★★ | A4 → Quadrat |
 | Katzengesicht | ★★ | A4 → Quadrat |
 | Tulpe (Stiel aus dem Reststreifen) | ★★ | A4 → Quadrat |
 | Himmel und Hölle | ★★ | A4 → Quadrat |
+| Tannenbaum | ★★ | A4 → Quadrat |
+| Herz | ★★ | A4 → Quadrat |
+| Hase | ★★ | A4 → Quadrat |
+| Wal | ★★ | A4 → Quadrat |
+| Monster-Lesezeichen | ★★ | A4 → Quadrat |
+| Segelflieger | ★★ | direkt A4 |
 | Papierschiff | ★★★ | direkt A4 |
 
 Bei „A4 → Quadrat“ zeigen die ersten Schritte, wie man aus dem A4-Blatt ein Quadrat macht.
@@ -37,6 +46,7 @@ Einfach `index.html` im Browser öffnen.
 
 In `js/figures.js` ein neues Objekt anlegen und in `FIGURES` eintragen.
 Die Zeichenhelfer (`P`, `V`, `M`, `A`, `FLIP` …) stehen in `js/draw.js`.
+Mit `js/fold.js` lassen sich die Papierformen nach jeder Faltung berechnen (Beispiele in `js/figures2.js`).
 
 ## Veröffentlichung
 

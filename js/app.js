@@ -111,7 +111,7 @@
     done.add(fig.id);
     localStorage.setItem(STORE, JSON.stringify([...done]));
     confetti();
-    if (speaking) speak(`Super gemacht! Dein ${fig.name} ist fertig.`);
+    if (speaking) speak(`Super gemacht! ${fig.name}: fertig!`);
     setTimeout(() => { location.hash = '#/'; }, 1600);
   }
 
