@@ -50,5 +50,5 @@ Mit `js/fold.js` lassen sich die Papierformen nach jeder Faltung berechnen (Beis
 
 ## Veröffentlichung
 
-Der Workflow `.github/workflows/pages.yml` veröffentlicht bei jedem Push auf `main`
-automatisch auf GitHub Pages (Einstellung: *Settings → Pages → Source: GitHub Actions*).
+GitHub Pages veröffentlicht den Branch `main` bei jedem Push automatisch
+(Einstellung: *Settings → Pages → Deploy from a branch → `main` / root*).
